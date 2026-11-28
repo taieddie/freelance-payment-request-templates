@@ -1,0 +1,25 @@
+{
+  "source": "https://easypayrequest.com/payment-request-email-template",
+  "templates": [
+    {
+      "id": "first_ask",
+      "stage": "day_0",
+      "subject": "Invoice {{invoice_number}} - {{project_name}} ({{amount}}) due {{due_date}}"
+    },
+    {
+      "id": "pre_due_nudge",
+      "stage": "day_minus_3",
+      "subject": "Friendly reminder: Invoice {{invoice_number}} ({{amount}}) due {{due_date}}"
+    },
+    {
+      "id": "overdue_7d",
+      "stage": "day_plus_7",
+      "subject": "Follow-up: Past-due Invoice {{invoice_number}} ({{amount}})"
+    },
+    {
+      "id": "final_notice_30d",
+      "stage": "day_plus_30",
+      "subject": "Final notice: Overdue Invoice {{invoice_number}} ({{amount}})"
+    }
+  ]
+}
